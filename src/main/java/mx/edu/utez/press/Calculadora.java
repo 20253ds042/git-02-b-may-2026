@@ -10,4 +10,8 @@ public class Calculadora {
        this.numero2 = 2;
     }
 
+    public double sumar () {
+        return numero1 + numero2;
+    }
+
 }
