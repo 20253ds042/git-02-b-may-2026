@@ -14,4 +14,8 @@ public class Calculadora {
         return numero1 + numero2;
     }
 
+    private double restar (){
+        return numero1 - numero2;
+
+    }
 }
