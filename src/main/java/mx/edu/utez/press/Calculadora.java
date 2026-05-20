@@ -10,4 +10,8 @@ public class Calculadora {
        this.numero2 = 2;
     }
 
+    private double restar (){
+        return numero1 - numero2;
+
+    }
 }
