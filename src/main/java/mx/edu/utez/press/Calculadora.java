@@ -1,0 +1,13 @@
+package mx.edu.utez.press;
+
+public class Calculadora {
+
+    private double numero1;
+    private double numero2;
+
+    public Calculadora (double numero1, double numero2) {
+       this.numero1 = 1;
+       this.numero2 = 2;
+    }
+
+}
